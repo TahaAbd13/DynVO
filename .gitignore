@@ -1,0 +1,44 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+
+# Downloaded inputs and generated experiment outputs
+data/
+masks/
+models/
+runs/
+third_party/
+wget-log*
+/Code & Materials/
+/Code & Materials.zip
+
+# Reports, slides, and PDF exports
+/PDFs/
+/report/
+/presentation/
+*.[pP][dD][fF]
+/DynVO_Final_Report.tex
+/DynVO_Final_Report.bib
+/DynVO_Final_Report_Source.zip
+/DynVO_Final_Presentation.tex
+/DynVO_Final_Presentation_Source.zip
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+/DynVO_*.log
+/DynVO_*.out
